@@ -1,2 +1,1 @@
-"""Modulo principal del clasificador de cafe."""
-
+"""Módulo principal del clasificador de calidad de café oro (Proyecto 2 - CGV-0601)."""
